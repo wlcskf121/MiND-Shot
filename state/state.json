@@ -7547,7 +7547,7 @@
   },
   "rsi2_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796417100,
+    "last_signal_bar": 1796418000,
     "ml": {
       "cal": {
         "a": 0.8502037090187341,
@@ -8315,7 +8315,7 @@
   },
   "stoch_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796417100,
+    "last_signal_bar": 1796418000,
     "ml": {
       "cal": {
         "a": 0.9619738671471184,
@@ -8628,13 +8628,13 @@
   "stoch_bracket_eth_1h": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 7245,
+      "duration_sec": 8127,
       "entry": 1540.39,
       "exit_style": "bracket",
       "init_sl": 1486.354042040959,
       "last_bar": 1796414400,
-      "live_pnl_leveraged": -3.69,
-      "live_pnl_pct": -0.369,
+      "live_pnl_leveraged": -11.74,
+      "live_pnl_pct": -1.174,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9076,7 +9076,7 @@
   },
   "vwap_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796417100,
+    "last_signal_bar": 1796418000,
     "ml": {
       "cal": {
         "a": 0.9286684010588394,
@@ -9779,13 +9779,13 @@
   "vwap_revert_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 1845,
+      "duration_sec": 2727,
       "entry": 1514.48,
       "exit_style": "revert",
       "init_sl": 1483.470429637368,
-      "last_bar": 1796417100,
-      "live_pnl_leveraged": 13.35,
-      "live_pnl_pct": 1.335,
+      "last_bar": 1796418000,
+      "live_pnl_leveraged": 5.16,
+      "live_pnl_pct": 0.516,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9827,7 +9827,7 @@
       "side": "long",
       "sl": 1483.470429637368,
       "strategy_id": "vwap_revert_eth_15m",
-      "target": 1542.0682988167796,
+      "target": 1541.3246711846537,
       "tf": "15m",
       "tp": null
     },
@@ -10539,7 +10539,7 @@
   },
   "zscore_revert_btc_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796417100,
+    "last_signal_bar": 1796418000,
     "ml": {
       "cal": {
         "a": 0.9169551350627674,
