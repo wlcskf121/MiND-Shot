@@ -7547,7 +7547,7 @@
   },
   "rsi2_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796377500,
+    "last_signal_bar": 1796378400,
     "ml": {
       "cal": {
         "a": 0.8428835832756482,
@@ -8315,7 +8315,7 @@
   },
   "stoch_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796377500,
+    "last_signal_bar": 1796378400,
     "ml": {
       "cal": {
         "a": 0.9332676712925354,
@@ -8628,13 +8628,13 @@
   "stoch_bracket_eth_1h": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 10845,
+      "duration_sec": 11730,
       "entry": 1554.66,
       "exit_style": "bracket",
       "init_sl": 1496.5297663574509,
       "last_bar": 1796374800,
-      "live_pnl_leveraged": -5.18,
-      "live_pnl_pct": -0.518,
+      "live_pnl_leveraged": -3.39,
+      "live_pnl_pct": -0.339,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9076,7 +9076,7 @@
   },
   "vwap_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796377500,
+    "last_signal_bar": 1796378400,
     "ml": {
       "cal": {
         "a": 0.9134724444547888,
@@ -9778,7 +9778,7 @@
   },
   "vwap_revert_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796377500,
+    "last_signal_bar": 1796378400,
     "ml": {
       "cal": {
         "a": 0.9340265049245889,
@@ -10487,13 +10487,13 @@
   "zscore_revert_btc_15m": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 10845,
+      "duration_sec": 11730,
       "entry": 51449.1,
       "exit_style": "revert",
       "init_sl": 49731.40024622707,
-      "last_bar": 1796377500,
-      "live_pnl_leveraged": -19.06,
-      "live_pnl_pct": -1.906,
+      "last_bar": 1796378400,
+      "live_pnl_leveraged": -18.52,
+      "live_pnl_pct": -1.852,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -10535,7 +10535,7 @@
       "side": "long",
       "sl": 49731.40024622707,
       "strategy_id": "zscore_revert_btc_15m",
-      "target": 51154.04499999997,
+      "target": 51088.56999999999,
       "tf": "15m",
       "tp": null
     },
