@@ -7547,7 +7547,7 @@
   },
   "rsi2_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796370300,
+    "last_signal_bar": 1796371200,
     "ml": {
       "cal": {
         "a": 0.8428835832756482,
@@ -8315,7 +8315,7 @@
   },
   "stoch_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796370300,
+    "last_signal_bar": 1796371200,
     "ml": {
       "cal": {
         "a": 0.9332676712925354,
@@ -8628,13 +8628,13 @@
   "stoch_bracket_eth_1h": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 3646,
+      "duration_sec": 4530,
       "entry": 1554.66,
       "exit_style": "bracket",
       "init_sl": 1496.5297663574509,
       "last_bar": 1796367600,
-      "live_pnl_leveraged": -6.72,
-      "live_pnl_pct": -0.672,
+      "live_pnl_leveraged": -8.15,
+      "live_pnl_pct": -0.815,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9076,7 +9076,7 @@
   },
   "vwap_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796370300,
+    "last_signal_bar": 1796371200,
     "ml": {
       "cal": {
         "a": 0.9134724444547888,
@@ -9778,7 +9778,7 @@
   },
   "vwap_revert_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796370300,
+    "last_signal_bar": 1796371200,
     "ml": {
       "cal": {
         "a": 0.9340265049245889,
@@ -10487,13 +10487,13 @@
   "zscore_revert_btc_15m": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 3646,
+      "duration_sec": 4530,
       "entry": 51449.1,
       "exit_style": "revert",
       "init_sl": 49731.40024622707,
-      "last_bar": 1796370300,
-      "live_pnl_leveraged": -18.79,
-      "live_pnl_pct": -1.879,
+      "last_bar": 1796371200,
+      "live_pnl_leveraged": -18.08,
+      "live_pnl_pct": -1.808,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -10535,7 +10535,7 @@
       "side": "long",
       "sl": 49731.40024622707,
       "strategy_id": "zscore_revert_btc_15m",
-      "target": 51663.490000000005,
+      "target": 51565.51499999997,
       "tf": "15m",
       "tp": null
     },
