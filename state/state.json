@@ -7548,13 +7548,13 @@
   "rsi2_bracket_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 931,
       "entry": 1583.51,
       "exit_style": "bracket",
       "init_sl": 1605.6691138544875,
       "last_bar": 1796380200,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 5.29,
+      "live_pnl_pct": 0.529,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -8368,7 +8368,7 @@
   },
   "stoch_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796379300,
+    "last_signal_bar": 1796380200,
     "ml": {
       "cal": {
         "a": 0.9332676712925354,
@@ -8681,13 +8681,13 @@
   "stoch_bracket_eth_1h": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 2731,
       "entry": 1546.26,
       "exit_style": "bracket",
       "init_sl": 1490.065049809821,
       "last_bar": 1796378400,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 18.67,
+      "live_pnl_pct": 1.867,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9130,13 +9130,13 @@
   "vwap_bracket_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 931,
       "entry": 1583.51,
       "exit_style": "bracket",
       "init_sl": 1605.6691138544875,
       "last_bar": 1796380200,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 5.29,
+      "live_pnl_pct": 0.529,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9884,7 +9884,7 @@
   },
   "vwap_revert_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796379300,
+    "last_signal_bar": 1796380200,
     "ml": {
       "cal": {
         "a": 0.9340265049245889,
@@ -10592,7 +10592,7 @@
   },
   "zscore_revert_btc_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796379300,
+    "last_signal_bar": 1796380200,
     "ml": {
       "cal": {
         "a": 0.9216004919119325,
