@@ -7549,13 +7549,13 @@
   "rsi2_bracket_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 1842,
+      "duration_sec": 2728,
       "entry": 1320.0,
       "exit_style": "bracket",
       "init_sl": 1295.9977069651272,
-      "last_bar": 1796512500,
-      "live_pnl_leveraged": -1.94,
-      "live_pnl_pct": -0.194,
+      "last_bar": 1796513400,
+      "live_pnl_leveraged": 2.19,
+      "live_pnl_pct": 0.219,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -8370,13 +8370,13 @@
   "stoch_bracket_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 928,
       "entry": 1317.12,
       "exit_style": "bracket",
       "init_sl": 1285.1665474635163,
       "last_bar": 1796513400,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 4.38,
+      "live_pnl_pct": 0.438,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9130,7 +9130,7 @@
   },
   "vwap_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796512500,
+    "last_signal_bar": 1796513400,
     "ml": {
       "cal": {
         "a": 0.9326780797869771,
@@ -9832,7 +9832,7 @@
   },
   "vwap_revert_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796512500,
+    "last_signal_bar": 1796513400,
     "ml": {
       "cal": {
         "a": 0.9372246140419828,
@@ -10541,13 +10541,13 @@
   "zscore_revert_btc_15m": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 1842,
+      "duration_sec": 2728,
       "entry": 42872.7,
       "exit_style": "revert",
       "init_sl": 41247.02662413351,
-      "last_bar": 1796512500,
-      "live_pnl_leveraged": -4.94,
-      "live_pnl_pct": -0.494,
+      "last_bar": 1796513400,
+      "live_pnl_leveraged": 0.16,
+      "live_pnl_pct": 0.016,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -10589,7 +10589,7 @@
       "side": "long",
       "sl": 41247.02662413351,
       "strategy_id": "zscore_revert_btc_15m",
-      "target": 43279.889999999985,
+      "target": 43254.569999999985,
       "tf": "15m",
       "tp": null
     },
