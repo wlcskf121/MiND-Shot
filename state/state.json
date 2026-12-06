@@ -7549,7 +7549,7 @@
   },
   "rsi2_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796522400,
+    "last_signal_bar": 1796523300,
     "ml": {
       "cal": {
         "a": 0.8585059239697593,
@@ -8318,13 +8318,13 @@
   "stoch_bracket_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 2728,
+      "duration_sec": 3637,
       "entry": 1346.47,
       "exit_style": "bracket",
       "init_sl": 1373.5972581746687,
-      "last_bar": 1796522400,
-      "live_pnl_leveraged": -12.09,
-      "live_pnl_pct": -1.209,
+      "last_bar": 1796523300,
+      "live_pnl_leveraged": -11.79,
+      "live_pnl_pct": -1.179,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9079,13 +9079,13 @@
   "vwap_bracket_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 937,
       "entry": 1360.9,
       "exit_style": "bracket",
       "init_sl": 1380.5722065086825,
       "last_bar": 1796523300,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": -1.06,
+      "live_pnl_pct": -0.106,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9834,13 +9834,13 @@
   "vwap_revert_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 937,
       "entry": 1360.9,
       "exit_style": "revert",
       "init_sl": 1387.1296086782431,
       "last_bar": 1796523300,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": -1.06,
+      "live_pnl_pct": -0.106,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9882,7 +9882,7 @@
       "side": "short",
       "sl": 1387.1296086782431,
       "strategy_id": "vwap_revert_eth_15m",
-      "target": 1338.1832945143753,
+      "target": 1339.2246765616994,
       "tf": "15m",
       "tp": null
     },
@@ -10594,7 +10594,7 @@
   },
   "zscore_revert_btc_15m": {
     "active_trade": null,
-    "last_signal_bar": 1796522400,
+    "last_signal_bar": 1796523300,
     "ml": {
       "cal": {
         "a": 0.9197017653806183,
