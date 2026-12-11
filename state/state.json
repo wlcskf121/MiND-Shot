@@ -7369,13 +7369,13 @@
   "rsi2_bracket_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 37843,
+      "duration_sec": 38729,
       "entry": 1433.15,
       "exit_style": "bracket",
       "init_sl": 1370.7490238642808,
       "last_bar": 1796990400,
-      "live_pnl_leveraged": 8.99,
-      "live_pnl_pct": 0.899,
+      "live_pnl_leveraged": 9.44,
+      "live_pnl_pct": 0.944,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -7608,13 +7608,13 @@
   "rsi2_bracket_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 9043,
+      "duration_sec": 9929,
       "entry": 1438.95,
       "exit_style": "bracket",
       "init_sl": 1453.8254205948876,
-      "last_bar": 1797012900,
-      "live_pnl_leveraged": -4.93,
-      "live_pnl_pct": -0.493,
+      "last_bar": 1797013800,
+      "live_pnl_leveraged": -5.37,
+      "live_pnl_pct": -0.537,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -8429,13 +8429,13 @@
   "stoch_bracket_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 929,
       "entry": 1444.43,
       "exit_style": "bracket",
       "init_sl": 1461.6820435259283,
       "last_bar": 1797013800,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": -1.55,
+      "live_pnl_pct": -0.155,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9189,7 +9189,7 @@
   },
   "vwap_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797012900,
+    "last_signal_bar": 1797013800,
     "ml": {
       "cal": {
         "a": 0.9031804906043676,
@@ -9891,7 +9891,7 @@
   },
   "vwap_revert_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797012900,
+    "last_signal_bar": 1797013800,
     "ml": {
       "cal": {
         "a": 0.9322316977129886,
@@ -10599,7 +10599,7 @@
   },
   "zscore_revert_btc_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797012900,
+    "last_signal_bar": 1797013800,
     "ml": {
       "cal": {
         "a": 0.8797142227736727,
