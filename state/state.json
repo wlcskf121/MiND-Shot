@@ -7368,8 +7368,61 @@
     }
   },
   "rsi2_bracket_eth": {
-    "active_trade": null,
-    "last_signal_bar": 1797048000,
+    "active_trade": {
+      "asset": "ETH",
+      "duration_sec": 0,
+      "entry": 1463.22,
+      "exit_style": "bracket",
+      "init_sl": 1513.215737556557,
+      "last_bar": 1797076800,
+      "live_pnl_leveraged": 0.0,
+      "live_pnl_pct": 0.0,
+      "ml_snap": {
+        "_pred": {
+          "experts": {
+            "base": 0.59833,
+            "buckets": 0.60194,
+            "ftrl": 0.590552,
+            "pool": 0.66867
+          },
+          "p": 0.606507
+        },
+        "p_tr": null,
+        "rsi_b": 2,
+        "ses_b": 1,
+        "sid": "rsi2_bracket_eth",
+        "side": "short",
+        "strat_b": 1,
+        "t": 1797062400,
+        "v": 2,
+        "vol_b": 0,
+        "x": {
+          "adx": -0.45506099140914336,
+          "atrp": 0.1389432793555081,
+          "dc": -0.2225209339563146,
+          "ds": -0.9749279121818236,
+          "hc": -0.4999999999999998,
+          "hs": 0.8660254037844387,
+          "rsi": 0.0225078971344584,
+          "side": -1.0,
+          "side_rsi": -0.0225078971344584,
+          "side_t20": 0.9538199650174912,
+          "side_t5": 0.2026789338384516,
+          "stretch": 0.17520977532722384,
+          "t20d": -0.9538199650174912,
+          "t5d": -0.2026789338384516,
+          "volr": -0.3501457398068839
+        }
+      },
+      "opened_bar": 1797076800,
+      "side": "short",
+      "sl": 1513.215737556557,
+      "strategy_id": "rsi2_bracket_eth",
+      "target": null,
+      "tf": "4h",
+      "tp": 1438.2221312217216
+    },
+    "last_signal_bar": 1797062400,
     "ml": {
       "cal": {
         "a": 0.9732723825016106,
@@ -7555,7 +7608,7 @@
   },
   "rsi2_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797075000,
+    "last_signal_bar": 1797075900,
     "ml": {
       "cal": {
         "a": 0.8487798157192892,
@@ -7927,7 +7980,7 @@
   },
   "rsi2_bracket_eth_1h": {
     "active_trade": null,
-    "last_signal_bar": 1797069600,
+    "last_signal_bar": 1797073200,
     "ml": {
       "cal": {
         "a": 0.9506810716754995,
@@ -8137,7 +8190,7 @@
   },
   "stoch_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797048000,
+    "last_signal_bar": 1797062400,
     "ml": {
       "cal": {
         "a": 1.027582459080828,
@@ -8323,7 +8376,7 @@
   },
   "stoch_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797075000,
+    "last_signal_bar": 1797075900,
     "ml": {
       "cal": {
         "a": 0.893588456526001,
@@ -8636,13 +8689,13 @@
   "stoch_bracket_eth_1h": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 27929,
+      "duration_sec": 28844,
       "entry": 1457.1,
       "exit_style": "bracket",
       "init_sl": 1483.9237590239125,
-      "last_bar": 1797069600,
-      "live_pnl_leveraged": -4.45,
-      "live_pnl_pct": -0.445,
+      "last_bar": 1797073200,
+      "live_pnl_leveraged": -4.08,
+      "live_pnl_pct": -0.408,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -8898,7 +8951,7 @@
   },
   "vwap_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797048000,
+    "last_signal_bar": 1797062400,
     "ml": {
       "cal": {
         "a": 1.0000598148757018,
@@ -9084,7 +9137,7 @@
   },
   "vwap_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797075000,
+    "last_signal_bar": 1797075900,
     "ml": {
       "cal": {
         "a": 0.8992401449908823,
@@ -9397,13 +9450,13 @@
   "vwap_bracket_eth_1h": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 9929,
+      "duration_sec": 10844,
       "entry": 1463.02,
       "exit_style": "bracket",
       "init_sl": 1480.0937841360703,
-      "last_bar": 1797069600,
-      "live_pnl_leveraged": -0.39,
-      "live_pnl_pct": -0.039,
+      "last_bar": 1797073200,
+      "live_pnl_leveraged": -0.01,
+      "live_pnl_pct": -0.001,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9659,7 +9712,7 @@
   },
   "vwap_revert_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797048000,
+    "last_signal_bar": 1797062400,
     "ml": {
       "cal": {
         "a": 0.9982108821241722,
@@ -9839,7 +9892,7 @@
   },
   "vwap_revert_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797075000,
+    "last_signal_bar": 1797075900,
     "ml": {
       "cal": {
         "a": 0.9312501297592447,
@@ -10152,13 +10205,13 @@
   "vwap_revert_eth_1h": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 9929,
+      "duration_sec": 10844,
       "entry": 1463.02,
       "exit_style": "revert",
       "init_sl": 1485.7850455147604,
-      "last_bar": 1797069600,
-      "live_pnl_leveraged": -0.39,
-      "live_pnl_pct": -0.039,
+      "last_bar": 1797073200,
+      "live_pnl_leveraged": -0.01,
+      "live_pnl_pct": -0.001,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -10200,7 +10253,7 @@
       "side": "short",
       "sl": 1485.7850455147604,
       "strategy_id": "vwap_revert_eth_1h",
-      "target": 1451.0992621341152,
+      "target": 1452.6137034508115,
       "tf": "1h",
       "tp": null
     },
@@ -10414,7 +10467,7 @@
   },
   "zscore_revert_btc": {
     "active_trade": null,
-    "last_signal_bar": 1797048000,
+    "last_signal_bar": 1797062400,
     "ml": {
       "cal": {
         "a": 1.0323605437197478,
@@ -10600,7 +10653,7 @@
   },
   "zscore_revert_btc_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797075000,
+    "last_signal_bar": 1797075900,
     "ml": {
       "cal": {
         "a": 0.8686662136807336,
@@ -10978,7 +11031,7 @@
   },
   "zscore_revert_btc_1h": {
     "active_trade": null,
-    "last_signal_bar": 1797069600,
+    "last_signal_bar": 1797073200,
     "ml": {
       "cal": {
         "a": 0.9654351892256109,
