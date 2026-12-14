@@ -7557,7 +7557,7 @@
   },
   "rsi2_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797266700,
+    "last_signal_bar": 1797267600,
     "ml": {
       "cal": {
         "a": 0.8478233743128307,
@@ -8140,13 +8140,13 @@
   "stoch_bracket_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 18057,
+      "duration_sec": 18936,
       "entry": 1452.14,
       "exit_style": "bracket",
       "init_sl": 1395.8342399869048,
       "last_bar": 1797249600,
-      "live_pnl_leveraged": -3.36,
-      "live_pnl_pct": -0.336,
+      "live_pnl_leveraged": -4.8,
+      "live_pnl_pct": -0.48,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -8384,7 +8384,7 @@
   },
   "stoch_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797266700,
+    "last_signal_bar": 1797267600,
     "ml": {
       "cal": {
         "a": 0.8887709792292033,
@@ -9092,7 +9092,7 @@
   },
   "vwap_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797266700,
+    "last_signal_bar": 1797267600,
     "ml": {
       "cal": {
         "a": 0.9022042507341373,
@@ -9794,7 +9794,7 @@
   },
   "vwap_revert_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797266700,
+    "last_signal_bar": 1797267600,
     "ml": {
       "cal": {
         "a": 0.9319634742231694,
@@ -10502,7 +10502,7 @@
   },
   "zscore_revert_btc_15m": {
     "active_trade": null,
-    "last_signal_bar": 1797266700,
+    "last_signal_bar": 1797267600,
     "ml": {
       "cal": {
         "a": 0.9152447470851943,
@@ -10881,13 +10881,13 @@
   "zscore_revert_btc_1h": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 46857,
+      "duration_sec": 47736,
       "entry": 47342.1,
       "exit_style": "revert",
       "init_sl": 46157.483949018264,
       "last_bar": 1797264000,
-      "live_pnl_leveraged": -11.23,
-      "live_pnl_pct": -1.123,
+      "live_pnl_leveraged": -14.24,
+      "live_pnl_pct": -1.424,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -10929,7 +10929,7 @@
       "side": "long",
       "sl": 46157.483949018264,
       "strategy_id": "zscore_revert_btc_1h",
-      "target": 47161.49500000002,
+      "target": 47154.36000000002,
       "tf": "1h",
       "tp": null
     },
