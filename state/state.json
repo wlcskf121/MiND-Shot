@@ -9580,13 +9580,13 @@
   "vwap_revert_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 161131,
+      "duration_sec": 161330,
       "entry": 1557.59,
       "exit_style": "revert",
       "init_sl": 1642.7663567115228,
       "last_bar": 1797796800,
-      "live_pnl_leveraged": 19.82,
-      "live_pnl_pct": 1.982,
+      "live_pnl_leveraged": 18.71,
+      "live_pnl_pct": 1.871,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9628,7 +9628,7 @@
       "side": "short",
       "sl": 1642.7663567115228,
       "strategy_id": "vwap_revert_eth",
-      "target": 1512.8969787322867,
+      "target": 1512.911277963777,
       "tf": "4h",
       "tp": null
     },
@@ -10341,13 +10341,13 @@
   "zscore_revert_btc": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 146731,
+      "duration_sec": 146930,
       "entry": 47226.9,
       "exit_style": "revert",
       "init_sl": 50513.13693330858,
       "last_bar": 1797796800,
-      "live_pnl_leveraged": 23.67,
-      "live_pnl_pct": 2.367,
+      "live_pnl_leveraged": 23.43,
+      "live_pnl_pct": 2.343,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -10389,7 +10389,7 @@
       "side": "short",
       "sl": 50513.13693330858,
       "strategy_id": "zscore_revert_btc",
-      "target": 46172.030000000006,
+      "target": 46172.600000000006,
       "tf": "4h",
       "tp": null
     },
@@ -10580,13 +10580,13 @@
   "zscore_revert_btc_15m": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 7231,
+      "duration_sec": 7430,
       "entry": 46087.4,
       "exit_style": "revert",
       "init_sl": 45470.73737509541,
       "last_bar": 1797813000,
-      "live_pnl_leveraged": 0.5,
-      "live_pnl_pct": 0.05,
+      "live_pnl_leveraged": 0.72,
+      "live_pnl_pct": 0.072,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -10628,7 +10628,7 @@
       "side": "long",
       "sl": 45470.73737509541,
       "strategy_id": "zscore_revert_btc_15m",
-      "target": 46384.105,
+      "target": 46384.605,
       "tf": "15m",
       "tp": null
     },
