@@ -7570,7 +7570,7 @@
   },
   "rsi2_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1798335900,
+    "last_signal_bar": 1798336800,
     "ml": {
       "cal": {
         "a": 0.8623870128681348,
@@ -8351,13 +8351,13 @@
   "stoch_bracket_eth_15m": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 931,
       "entry": 1579.8,
       "exit_style": "bracket",
       "init_sl": 1587.6790032284339,
       "last_bar": 1798336800,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 0.77,
+      "live_pnl_pct": 0.077,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -9123,7 +9123,7 @@
   },
   "vwap_bracket_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1798335900,
+    "last_signal_bar": 1798336800,
     "ml": {
       "cal": {
         "a": 0.9089505997080181,
@@ -9837,7 +9837,7 @@
   },
   "vwap_revert_eth_15m": {
     "active_trade": null,
-    "last_signal_bar": 1798335900,
+    "last_signal_bar": 1798336800,
     "ml": {
       "cal": {
         "a": 0.9297744930402954,
@@ -10360,13 +10360,13 @@
   "zscore_revert_btc": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 352847,
+      "duration_sec": 353731,
       "entry": 48024.7,
       "exit_style": "revert",
       "init_sl": 51456.85344451136,
       "last_bar": 1798315200,
-      "live_pnl_leveraged": -26.71,
-      "live_pnl_pct": -2.671,
+      "live_pnl_leveraged": -25.31,
+      "live_pnl_pct": -2.531,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -10408,7 +10408,7 @@
       "side": "short",
       "sl": 51456.85344451136,
       "strategy_id": "zscore_revert_btc",
-      "target": 49016.25999999998,
+      "target": 49012.88999999998,
       "tf": "4h",
       "tp": null
     },
@@ -10604,7 +10604,7 @@
   },
   "zscore_revert_btc_15m": {
     "active_trade": null,
-    "last_signal_bar": 1798335900,
+    "last_signal_bar": 1798336800,
     "ml": {
       "cal": {
         "a": 0.8900876628717795,
